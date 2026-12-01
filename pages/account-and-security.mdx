@@ -9,7 +9,7 @@ keywords: ["login","sign in","code","otp","password","2fa","two-factor","authent
 
 TeXeR has no passwords. You sign in with a code sent to your email address, and you can add an authenticator app as a second step. This guide covers signing in, two-factor authentication, sessions, your profile, exporting your data, and deleting your account.
 
-**Profile**, **Settings**, **Billing**, and **Log out** are in the account menu: click your name in the sidebar.
+**Profile**, **Settings**, **AI**, **Billing**, **Help**, and **Log out** are in the account menu: click your name in the sidebar. Each of them opens its section of **Settings**, which lists every part of your account down its side: Profile, Security, Notifications, Appearance, AI, API and apps, Billing, and Help.
 
 ## Sign in with an emailed code
 
@@ -38,7 +38,7 @@ With two-factor authentication on, signing in takes the emailed code and then a 
 
 ### Turn it on
 
-1. Open **Settings**. Under **Security**, next to **Two-factor authentication**, click **Enable**.
+1. Open **Settings**, then **Security**. Next to **Two-factor authentication**, click **Enable**.
 2. Scan the QR code with an authenticator app. To type the key instead, click **Reveal** next to **Setup key**.
 3. Enter the six-digit code the app shows under **Verify code**, and click **Enable 2FA**.
 
@@ -58,7 +58,7 @@ Under **Security**, click **Disable**. Enter the current code from your authenti
 
 ## Active sessions
 
-Each time you sign in, TeXeR records a session for that browser. **Settings** lists the ones that are still signed in under **Active sessions**, most recently used first, with the kind of device, the browser, the operating system, the country the connection came from, and when the session was last active. The country is worked out from the IP address on our own servers; the address is not sent to anyone else.
+Each time you sign in, TeXeR records a session for that browser. **Settings**, under **Security**, lists the ones that are still signed in under **Active sessions**, most recently used first, with the kind of device, the browser, the operating system, the country the connection came from, and when the session was last active. The country is worked out from the IP address on our own servers; the address is not sent to anyone else.
 
 - The session you are using right now is marked **Current**.
 - To end another session, click the bin button at the end of its row. That browser is signed out at once.
@@ -86,7 +86,7 @@ Open **Profile**, click **Edit profile**, change the fields, and click **Save ch
 
 **Everything.** There is no button for this in the app. The API has an endpoint that returns your data as one JSON file:
 
-1. In **Settings**, under **API keys**, click **Create API key**, give it a name, and copy the key. It is shown only once.
+1. In **Settings**, under **API and apps**, click **Create API key**, give it a name, and copy the key. It is shown only once.
 2. Call the endpoint with the key:
 
 ```bash
@@ -103,7 +103,7 @@ The file holds your profile, the projects you own with the text of their files, 
 2. Type `delete permanently` and click **Delete my account**.
 
 <Callout type="warning" title="Cancel a paid plan first">
-  Deleting your account does not cancel a subscription, and you cannot reach **Billing** once the account is closed. If you are on a paid plan, cancel it from [Billing](/billing) before you delete the account.
+  Deleting your account does not cancel a subscription, and you cannot reach **Billing** once the account is closed. If you are on a paid plan, cancel it from [Billing](/settings/billing) before you delete the account.
 </Callout>
 
 What happens, and when:
